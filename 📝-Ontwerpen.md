@@ -1,1 +1,1 @@
-asd
+Voor het maken van deze site heb ik geen ontwerpen gemaakt. De reden daarvoor is omdat ik eerder met dezelfde userstory heb gewerkt dus daar al schetsen voor heb gemaakt die [hier](https://github.com/Trisjan/the-client-case/wiki/%F0%9F%93%9D-Ontwerpen) te vinden zijn. Voor de aanpassingen op basis van de huisstijl is er daarom ook niet veel veranderd aan de site.
