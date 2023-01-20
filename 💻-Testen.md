@@ -1,1 +1,1 @@
-asd
+Voor het testen heb ik mijn site gebruikt op mijn telefoon en laptop. Ook heb ik gebruik gemaakt van de extension liveserver om bij elke aanpassing live te kunnen zien wat er veranderd en het te live te testen.
