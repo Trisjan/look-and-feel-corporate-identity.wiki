@@ -1,1 +1,5 @@
-asd
+Tijdens de analysefase heb ik als eerst de bijgeleverde instructions document doorgenomen. De opdracht is dat je een component of een website moet maken voor de opdrachtgever op basis van een bestaande huisstijl. Bij deze leertaak hoorde 2 deeltaken. Die 2 deeltaken zijn:
+* [look-and-feel-living-styleguide](https://github.com/Trisjan/look-and-feel-living-styleguide)
+* [look-and-feel-custom-properties](https://github.com/Trisjan/look-and-feel-custom-properties)
+
+Het is de bedoeling dat je het werk van deze 2 deeltaken terug verwerkt in deze leertaak. Dus bij de styleguide die we hebben gemaakt moesten we dus de styling van deze opdracht erop aanpassen. Bij het maken van deze opdracht heb ik de userstory "als docent wil ik een prettig te navigeren overzicht met alle werkvormen zodat ik een werkvorm kan vinden die bij mijn les past."
